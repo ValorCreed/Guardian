@@ -1,0 +1,50 @@
+The Guardian - License for the app
+
+Copyright (c) 2026 Kreed Corporations. All rights reserved.
+
+"The app" means The Guardian for Android in the form published here, together with
+its name, logo, pictures and texts.
+
+1. What you may do
+
+You may download, install and use official copies of the app, free of charge, on
+devices that you own or control. Some features may need a paid plan. The terms of
+service in the app apply to its use.
+
+You may share links to this page.
+
+2. What you may not do
+
+Unless we allow it in writing, you may not:
+
+- publish, sell, rent or pass on copies of the app, or offer it for download
+  elsewhere;
+- change the app, or publish anything made from it;
+- take the app apart to obtain its source code, except where the law allows this
+  regardless of these terms;
+- remove copyright or license notices;
+- use the name or logo of The Guardian in a way that suggests that something else
+  comes from us or is approved by us.
+
+Looking for security problems in good faith, in the way described in SECURITY.md,
+is welcome and does not break these terms.
+
+3. Software by others
+
+The app contains open-source software. It stays under its own licenses, which are
+listed in THIRD-PARTY-LICENSES.txt and in the app. Nothing here limits the rights
+those licenses give you.
+
+4. No warranty
+
+The app is provided "as is", without warranty of any kind, as far as the law
+allows. As far as the law allows, we are not liable for damage that results from
+using it or from not being able to use it. Rights that the law gives you and that
+cannot be excluded stay in place.
+
+5. End
+
+This permission ends if you break these terms. You then have to stop using the app
+and remove it.
+
+All rights that are not granted here are reserved.
